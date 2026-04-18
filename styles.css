@@ -220,7 +220,7 @@ section { padding: clamp(4rem, 8vw, 7rem) clamp(1.5rem, 5vw, 4rem); }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1800&q=80');
+  background-image: url('assets/living-room-2.jpg');
   background-size: cover;
   background-position: center;
   opacity: 0.45;
