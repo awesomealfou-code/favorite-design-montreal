@@ -148,6 +148,45 @@ p { font-size: 1rem; color: var(--mid); }
 .dark-nav .nav-links a:hover, .dark-nav .nav-links a.active { color: var(--white); }
 .nav-cta { margin-left: 1rem; }
 
+/* LANG TOGGLE */
+.lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1.5px solid rgba(255,255,255,0.3);
+  border-radius: 2px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+#navbar.scrolled .lang-toggle { border-color: var(--border); }
+.lang-opt {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  color: rgba(255,255,255,0.5);
+  transition: all var(--transition);
+  user-select: none;
+  background: transparent;
+  border: none;
+  font-family: var(--font-body);
+}
+.lang-opt.active {
+  background: var(--gold);
+  color: var(--white);
+}
+.lang-opt:not(.active):hover { color: var(--white); }
+#navbar.scrolled .lang-opt { color: var(--soft); }
+#navbar.scrolled .lang-opt.active { background: var(--gold); color: var(--white); }
+#navbar.scrolled .lang-opt:not(.active):hover { color: var(--charcoal); }
+.lang-sep {
+  font-size: 0.65rem;
+  color: rgba(255,255,255,0.2);
+  pointer-events: none;
+}
+#navbar.scrolled .lang-sep { color: var(--border); }
+
 /* MOBILE NAV */
 .hamburger {
   display: none;
@@ -217,17 +256,14 @@ section { padding: clamp(4rem, 8vw, 7rem) clamp(1.5rem, 5vw, 4rem); }
   overflow: hidden;
   background: var(--charcoal);
 }
-.hero-bg {
+.hero-video {
   position: absolute;
   inset: 0;
-  background-image: url('assets/living-room-2.jpg');
-  background-size: cover;
-  background-position: center;
-  opacity: 0.45;
-  transform: scale(1.05);
-  transition: transform 8s ease;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
 }
-.hero-bg.loaded { transform: scale(1); }
 .hero-overlay {
   position: absolute;
   inset: 0;

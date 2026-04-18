@@ -20,12 +20,6 @@ window.addEventListener('scroll', () => {
   }
 });
 
-// Hero parallax bg ken burns
-if (heroBg) {
-  window.addEventListener('load', () => {
-    heroBg.classList.add('loaded');
-  });
-}
 
 // MOBILE NAV
 const hamburger = document.getElementById('hamburger');
