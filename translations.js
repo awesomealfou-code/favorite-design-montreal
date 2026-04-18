@@ -309,15 +309,8 @@ function applyLang(lang) {
   localStorage.setItem('fd-lang', lang);
 }
 
-function initLang() {
-  const saved = localStorage.getItem('fd-lang') || 'fr';
-  applyLang(saved);
-}
-
-// Toggle handler
-document.addEventListener('DOMContentLoaded', () => {
-  initLang();
-  document.querySelectorAll('.lang-opt').forEach(opt => {
-    opt.addEventListener('click', () => applyLang(opt.dataset.lang));
-  });
+// Script is loaded at bottom of body — DOM is ready, run directly
+applyLang(localStorage.getItem('fd-lang') || 'fr');
+document.querySelectorAll('.lang-opt').forEach(opt => {
+  opt.addEventListener('click', () => applyLang(opt.dataset.lang));
 });
